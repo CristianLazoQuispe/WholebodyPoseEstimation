@@ -50,7 +50,7 @@ gpu = ["onnxruntime-gpu[cuda,cudnn]>=1.21"]
 demo = ["gradio>=6", "gradio_client>=1", "wholebodypose[mediapipe,video]"]
 hf = ["huggingface_hub>=0.25"]
 all = ["wholebodypose[mediapipe,filters,video]"]
-dev = ["pytest>=8", "pytest-cov>=5", "ruff==0.17.6", "pre-commit>=3", "build>=1.2", "wholebodypose[hf,datasets]"]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff==0.17.7", "pre-commit>=3", "build>=1.2", "wholebodypose[hf,datasets]"]
 
 [project.scripts]
 wholebodypose = "wholebodypose.cli:main"
